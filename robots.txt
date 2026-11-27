@@ -1,0 +1,4 @@
+# SHIEROUU robots policy
+User-agent: *
+Allow: /
+# Sitemap declaration pending until the production domain is supplied.
